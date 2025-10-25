@@ -55,3 +55,4 @@ public class DatabaseManager {
         return viewedIds;
     }
 }
+

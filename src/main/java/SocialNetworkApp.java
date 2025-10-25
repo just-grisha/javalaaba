@@ -177,3 +177,4 @@ public class SocialNetworkApp extends JFrame {
                 "История просмотров", JOptionPane.INFORMATION_MESSAGE);
     }
 }
+

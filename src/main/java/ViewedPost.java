@@ -21,3 +21,4 @@ public class ViewedPost {
     public String getViewedAt() { return viewedAt; }
     public void setViewedAt(String viewedAt) { this.viewedAt = viewedAt; }
 }
+
